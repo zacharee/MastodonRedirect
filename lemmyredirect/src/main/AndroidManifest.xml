@@ -41,8 +41,7 @@
                 <data android:host="api.rabotaem.app" />
                 <data android:host="api.renegados.es" />
                 <data android:host="arcanomicon.com" />
-                <data android:host="ayomabar.com" />
-                <data android:host="bangbang93.com" />
+                <data android:host="awful.systems" />
                 <data android:host="baraza.africa" />
                 <data android:host="basenjiforums.com" />
                 <data android:host="bb.fallenstar.de" />
@@ -64,6 +63,8 @@
                 <data android:host="breakfast.haus" />
                 <data android:host="brownsboard.com" />
                 <data android:host="caint.ie" />
+                <data android:host="cake.kobel.fyi" />
+                <data android:host="ccstars.io" />
                 <data android:host="chachara.club" />
                 <data android:host="champserver.net" />
                 <data android:host="charla.gamingnight.uy" />
@@ -73,7 +74,6 @@
                 <data android:host="cktserv.org" />
                 <data android:host="climax.is" />
                 <data android:host="cohao.cn" />
-                <data android:host="collapse.cat" />
                 <data android:host="communick.news" />
                 <data android:host="community.925.group" />
                 <data android:host="community.alphaledger.ai" />
@@ -129,6 +129,7 @@
                 <data android:host="fasheng.ing" />
                 <data android:host="fbrc.nodebb.com" />
                 <data android:host="fed.dyne.org" />
+                <data android:host="feddit.dk" />
                 <data android:host="feddit.it" />
                 <data android:host="feddit.nl" />
                 <data android:host="feddit.online" />
@@ -144,7 +145,6 @@
                 <data android:host="forum.ayom.media" />
                 <data android:host="forum.castellvirtual.com" />
                 <data android:host="forum.cloudron.io" />
-                <data android:host="forum.cobisoft.de" />
                 <data android:host="forum.creaticode.com" />
                 <data android:host="forum.dabar.chat" />
                 <data android:host="forum.digiwoh.de" />
@@ -189,7 +189,6 @@
                 <data android:host="geultarae.cloud" />
                 <data android:host="gregtech.eu" />
                 <data android:host="group.lt" />
-                <data android:host="hackertalks.com" />
                 <data android:host="hardpass.lol" />
                 <data android:host="hell.cloud" />
                 <data android:host="helpos.ca" />
@@ -211,6 +210,7 @@
                 <data android:host="kbin.earth" />
                 <data android:host="kbin.melroy.org" />
                 <data android:host="kopitalk.net" />
+                <data android:host="krabb.org" />
                 <data android:host="kutsuya.dev" />
                 <data android:host="l.cypherworld.net" />
                 <data android:host="l.hostux.net" />
@@ -229,7 +229,6 @@
                 <data android:host="lemming.megumin.org" />
                 <data android:host="lemmit.online" />
                 <data android:host="lemmus.org" />
-                <data android:host="lemmy-test-2026-11-v1.pikaser.net" />
                 <data android:host="lemmy.1095.me" />
                 <data android:host="lemmy.14042003.xyz" />
                 <data android:host="lemmy.30p87.de" />
@@ -244,7 +243,6 @@
                 <data android:host="lemmy.bitsofsimplicity.com" />
                 <data android:host="lemmy.blackeco.com" />
                 <data android:host="lemmy.blahaj.zone" />
-                <data android:host="lemmy.bleh.au" />
                 <data android:host="lemmy.blueberryicetea.com" />
                 <data android:host="lemmy.bosio.info" />
                 <data android:host="lemmy.brief.guru" />
@@ -261,6 +259,7 @@
                 <data android:host="lemmy.cyber-neurones.org" />
                 <data android:host="lemmy.dbzer0.com" />
                 <data android:host="lemmy.decronym.xyz" />
+                <data android:host="lemmy.defangled.online" />
                 <data android:host="lemmy.duckpond.social" />
                 <data android:host="lemmy.durstig.online" />
                 <data android:host="lemmy.eco.br" />
@@ -268,7 +267,6 @@
                 <data android:host="lemmy.federate.cc" />
                 <data android:host="lemmy.fedi.zutto.fi" />
                 <data android:host="lemmy.fediverse.jp" />
-                <data android:host="lemmy.freewilltiger.page" />
                 <data android:host="lemmy.fromshado.ws" />
                 <data android:host="lemmy.funami.tech" />
                 <data android:host="lemmy.glasgow.social" />
@@ -280,7 +278,6 @@
                 <data android:host="lemmy.hameteman.com" />
                 <data android:host="lemmy.harryslab2.xyz" />
                 <data android:host="lemmy.helvetet.eu" />
-                <data android:host="lemmy.hogru.ch" />
                 <data android:host="lemmy.horwood.cloud" />
                 <data android:host="lemmy.hostux.net" />
                 <data android:host="lemmy.imagisphe.re" />
@@ -291,7 +288,6 @@
                 <data android:host="lemmy.k2pk.com" />
                 <data android:host="lemmy.keimai.space" />
                 <data android:host="lemmy.kfed.org" />
-                <data android:host="lemmy.killtime.online" />
                 <data android:host="lemmy.lakes.house" />
                 <data android:host="lemmy.librarysocialism.social" />
                 <data android:host="lemmy.linuxuserspace.show" />
@@ -325,7 +321,6 @@
                 <data android:host="lemmy.pierre-couy.fr" />
                 <data android:host="lemmy.pixelpassport.studio" />
                 <data android:host="lemmy.pleasestopfaxing.social" />
-                <data android:host="lemmy.pobierz.net" />
                 <data android:host="lemmy.pt" />
                 <data android:host="lemmy.razbot.xyz" />
                 <data android:host="lemmy.redwombat.social" />
@@ -377,7 +372,6 @@
                 <data android:host="maple.social" />
                 <data android:host="mbin.linuxnation.social" />
                 <data android:host="mbin.melroy.org" />
-                <data android:host="meeplepirate.ddns.net" />
                 <data android:host="melinyel.net" />
                 <data android:host="mimiclem.me" />
                 <data android:host="minecraftforgefrance.fr" />
@@ -401,10 +395,11 @@
                 <data android:host="nodesphere.site" />
                 <data android:host="nord.pub" />
                 <data android:host="nord.red" />
-                <data android:host="notizie.bida.im" />
                 <data android:host="on200.com" />
+                <data android:host="ono-srv.asuscomm.com" />
                 <data android:host="orcas.enjoying.yachts" />
                 <data android:host="overctrl.dbzer0.com" />
+                <data android:host="p.timeyak.com" />
                 <data android:host="palaver.p3x.de" />
                 <data android:host="parenti.sh" />
                 <data android:host="pawb.social" />
@@ -429,7 +424,7 @@
                 <data android:host="piefed.linenoise.vip" />
                 <data android:host="piefed.nl" />
                 <data android:host="piefed.nz" />
-                <data android:host="piefed.projetretro.io" />
+                <data android:host="piefed.rizzlers.win" />
                 <data android:host="piefed.social" />
                 <data android:host="piefed.uberpurple.com" />
                 <data android:host="piefed.wjs018.xyz" />
@@ -438,7 +433,6 @@
                 <data android:host="piefed.zeromedia.vip" />
                 <data android:host="piefed.zip" />
                 <data android:host="piefeed.com" />
-                <data android:host="planete-warez.net" />
                 <data android:host="polykyklo.gr" />
                 <data android:host="pre-api.renegados.es" />
                 <data android:host="probeforum.com" />
@@ -473,8 +467,10 @@
                 <data android:host="slangenettet.pyjam.as" />
                 <data android:host="slevin.horse" />
                 <data android:host="slimeserversau.com" />
+                <data android:host="slrpnk.net" />
                 <data android:host="smarthome.community" />
                 <data android:host="smarthome.forum" />
+                <data android:host="social.dn42.us" />
                 <data android:host="social.ggbox.fr" />
                 <data android:host="social.nerdhouse.io" />
                 <data android:host="social.samerion.com" />
@@ -484,7 +480,7 @@
                 <data android:host="startrek.website" />
                 <data android:host="sub.community" />
                 <data android:host="sublem.com" />
-                <data android:host="sudonix.org" />
+                <data android:host="substream.social" />
                 <data android:host="supernova.place" />
                 <data android:host="support.sweetpproductions.com" />
                 <data android:host="sysadmins.zone" />
@@ -493,7 +489,7 @@
                 <data android:host="tarte.nuage-libre.fr" />
                 <data android:host="tech.pr0n.pl" />
                 <data android:host="thebrainbin.org" />
-                <data android:host="timeyak.com" />
+                <data android:host="thelemmy.club" />
                 <data android:host="tkohhh.social" />
                 <data android:host="toast.ooo" />
                 <data android:host="traveltalks.ru" />
@@ -510,7 +506,6 @@
                 <data android:host="wetshav.ing" />
                 <data android:host="whatcom.social" />
                 <data android:host="www.bangbang93.com" />
-                <data android:host="www.biblenkjv.net" />
                 <data android:host="www.ccstars.io" />
                 <data android:host="yall.theatl.social" />
                 <data android:host="zegheteens.nl" />
